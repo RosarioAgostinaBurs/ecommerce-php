@@ -1,0 +1,503 @@
+@import url('https://fonts.googleapis.com/css2?family=Graduate&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+pre{
+    border:thin solid gainsboro;
+    border-radius: 1em;
+    background-color: ghostwhite;
+    margin: 1em;
+    padding: 1em;
+    color: rgb(44, 44, 44);
+    white-space: pre-wrap;       /* css-3 */
+    white-space: -moz-pre-wrap;  /* Mozilla, since 1999 */
+    white-space: -pre-wrap;      /* Opera 4-6 */
+    white-space: -o-pre-wrap;    /* Opera 7 */
+    word-wrap: break-word;       /* Internet Explorer 5.5+ */
+}
+
+body {
+    font-family: "Montserrat", serif;
+    background-color: #ececec;
+}
+
+main {
+    background-color: #fbfbfb;
+}
+
+p 
+{
+    line-height: 1.7rem;
+}
+
+h3{
+    line-height: 1.8rem;
+}
+
+nav img
+{
+    width: 90%;
+}
+
+strong {
+    color: #e2001a;
+}
+
+.carousel-banner {
+    aspect-ratio: 2/1;
+    background-color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+
+.slide-1{
+    background-image:url('../imagenes/slider/slide1.jpg');
+}
+
+.slide-2{
+    background-image:url('../imagenes/slider/slide2.jpg');
+}
+
+.slide-3{
+    background-image:url('../imagenes/slider/slide3.jpg');
+}
+
+.contenido-slide 
+{
+    max-width: 70%;
+}
+
+.contenido-slide p{
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.648);
+}
+
+.contenido-slide a 
+{
+    color: white;
+    background-color: #e2001a;
+    border: #e2001a;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.648);
+}
+
+nav li {
+    border-bottom: solid 1px rgb(227, 227, 227);
+    font-size: 15px;
+}
+
+nav {
+    box-shadow: 0px 5px 12px 0px rgba(0, 0, 0, 0.12);
+}
+
+h2, h1
+{
+    font-weight: 700;
+    color: #e2001a;
+    font-size: 32px;
+}
+
+h2>span {
+    display: block;
+    font-size: 20px;
+    color: #8f8f8f;
+}
+
+.mision-valores h3
+{
+    color: #fff;
+    background-color: #e2001a;
+    border-radius: 0.4rem;
+}
+
+.producto .btn-azul:hover
+{
+    color: #e2001a;
+    background-color: #fdd6db;
+}
+
+
+.producto .btn-azul
+{
+    background-color: #e2001a;
+    color: #fdd6db;
+}
+
+.producto, .mision-valores
+{
+    box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.250);
+}
+
+.producto h3 {
+    background-color: #fdd6db;
+    color: #e2001a;
+    border-top: solid 2px #e2001a;
+    border-bottom: solid 2px #e2001a;
+}
+
+.precio, .precio-detalle
+{
+    background-color: #fdd6db;
+    color: #e2001a;
+}
+
+.contacto .form-control:focus {
+    border-color: #e2001a;
+    box-shadow: 0 0 0 .25rem rgb(253 13 13 / 25%);
+}
+
+.royal-canin .accordion-button:not(.collapsed) {
+    color: #e2001a;
+    background-color: #eeeeee;
+}
+
+.royal-canin button.accordion-button:focus {
+    box-shadow: 0 0 0 .25rem rgb(253 13 13 / 25%);
+}
+
+.boton-formulario button
+{
+    background-color: #a30014;
+    border-color: #a30014;
+    box-shadow: 3px 4px 6px rgba(0, 0, 0, 0.150);
+}
+
+.boton-formulario button:hover
+{
+    background-color: #fdd6db;
+    color: #a30014;
+    border-color: #a30014;
+}
+
+.royal-canin {
+    background-color: #fdd6db;
+}
+
+.royal-canin img
+{
+    border-radius: 0.3rem;
+    box-shadow: 3px 4px 6px rgba(0, 0, 0, 0.250);
+}
+
+.encarga {
+    font-weight: 600;
+    color: #a30014;
+}
+
+.introduccion img {
+    filter: drop-shadow(5px 4px 7px rgb(173, 173, 173));
+}
+
+.producto img{
+    filter: drop-shadow(8px 6px 6px rgb(173, 173, 173));
+}
+
+footer {
+    background-color: #fbfbfb;
+    border-top: solid 3px #a30014;
+}
+
+footer p{
+    font-size: 16px;
+}
+
+.datos-alumna li
+{
+    list-style: none;
+}
+
+.admin a.btn {
+    width: 100%;
+}
+
+p.txt-ne {
+    font-size: 20px;
+    font-weight: 600;
+    color: #e2001a;
+    margin-bottom: 5px;
+}
+
+#admin-alimento img {
+    width: 180px;
+}
+
+.v-eliminar a.btn
+ {
+    width: 20%;
+}
+
+#dashboard .c-ad {
+    background-color: #ececec;
+    border: solid 4px #fbfbfb;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+#dashboard .c-ad:hover {
+    background-color: #e35f6e;
+}
+
+#dashboard a {
+    text-decoration: none;
+    color: #313131;
+}
+
+#dashboard a:hover {
+    text-decoration: underline;
+    color: #313131;
+}
+
+.edit-al img {
+    width: 70%;
+}
+
+.login-admin form {
+    background-color: #e6e6e6;
+    padding: 50px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+section.login-front form
+{
+    background-color: #ffc5cc;
+    padding: 50px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#carrito img {
+    width: 30%;
+    display: inline-block;
+}
+
+#carrito h3 {
+    font-size: 17px;
+    display: inline-block;
+}
+
+td.columna-p {
+    width: 45%;
+}
+
+th.cols-tabla {
+    background-color: black;
+    color: white;
+}
+
+th.cols-tabla {
+    background-color: #afafaf;
+    color: white;
+    border-bottom: 3px solid #696969;
+}
+
+td.contenido
+{
+    vertical-align: middle;
+}
+
+.contenido input[type="number"] {
+    width: 40%;
+}
+
+.contenido a.btn {
+    background: none;
+    border: none;
+    color: #e2001a;
+    font-weight: 600;
+}
+
+.contenido a.btn:hover {
+    text-decoration: underline;
+}
+
+#carrito table, #finalizar_compra table 
+{
+    border: solid 1px #dcdcdc;
+    margin-bottom: 0;
+}
+
+a.btn.seguir {
+    background: none;
+    border: none;
+    color: #2d2d2d;
+    font-weight: 600;
+}
+
+a.btn.seguir:hover {
+    text-decoration: underline;
+}
+
+#carrito input[type="submit"] {
+    background: none;
+    border: solid 2px #ffcfd2;
+    width: 22%;
+}
+
+#carrito input[type="submit"]:hover {
+    border: solid 2px #e92c1a;
+}
+
+a.vaciar {
+    background-color: #e5001a;
+    border: none;
+    width: 22%;
+}
+
+a.finalizar {
+    width: 30%;
+    font-weight: 600;
+    background-color: #e5001a;
+}
+
+a.finalizar:hover {
+    box-shadow: 9px 13px 11px -11px rgba(88, 88, 88, 0.50);
+    background-color: #e5001a;
+}
+
+.total p {
+    font-size: 19px;
+    background-color: #dcdcdc;
+    padding: 10px 30px;
+    width: 30%;
+    border-radius: 0px 0px 7px 7px;;
+    font-weight: 600;
+}
+
+h3.etiquetas-tit {
+    background-color: #e3e3e3;
+    padding: 10px;
+    text-align: center;
+    color: #444444;
+    border-radius: 7px 7px 0px 0px;
+    border-bottom: solid 2px #c4c4c4;
+}
+
+.detalle .agregar {
+    background-color: #e4001a;
+    border: none;
+}
+
+nav li.usuario-ad {
+    width: 30%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 768px) 
+{
+    nav li {
+        border-bottom: none;
+    }
+
+    .introduccion h2, .productos h2, .royal-canin h2
+    .introduccion h1, .productos h1, .royal-canin h1 {
+        padding-bottom: 1rem;
+    }
+
+    .producto h3
+    {
+        min-height: 90px;
+    }
+
+    .descripcion-producto {
+        min-height: 390px;
+    }
+
+    .fila-2
+    {
+        flex: 32%;
+    }
+
+    .fila-3
+    {
+        flex: 48%;
+    }
+}
+
+
+@media (min-width: 992px) 
+{ 
+    .mision-valores {
+        margin-top: 1.5rem;
+    }
+
+    .mision-valores p {
+        min-height: 150px;
+    }
+
+    .descripcion-producto {
+        min-height: 420px;
+    }
+
+    .maquetado-flex
+    {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    .contacto
+    {
+        background-image: url('../imagenes/fondo.jpg');
+        background-size: contain;
+        padding-bottom: 3rem;
+    }
+
+    .contacto h2, .contacto h1, .contacto p, .contacto form 
+    {
+        background-color: #ffffffd4;
+        width: 750px;
+        margin: 0 auto;
+    }
+
+    .contacto p, .contacto form {
+        padding: 0 1rem 1rem 1rem;
+    }
+    
+    .contacto h2, .contacto h1 {
+        padding: 1rem 0;
+    }
+
+    .producto h3 {
+        min-height: 110px;
+    }
+
+    .form-producto form 
+    {
+        padding-top: 2rem;
+    }
+
+    .tit-producto
+    {
+        padding-bottom: 1rem;
+    }
+}
+
+@media (min-width: 1200px) 
+{
+    .descripcion-producto {
+        min-height: 330px;
+    }
+
+    .producto h3 {
+        min-height: 90px;
+    }
+}
+
+
+@media (min-width: 1400px)
+{
+    .acc-flex, .grilla-flex {
+        flex: 48%;
+    }
+
+    .descripcion-producto {
+        min-height: 280px;
+    }
+
+}
+
